@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://eretek.github.io/sitemap.xml
